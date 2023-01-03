@@ -1,4 +1,4 @@
-# Wanna hide something behind a paywall? Or maybe defend your secrets from prying eyes
+# Wanna hide something behind a paywall? Or maybe defend your secrets from prying eyes?
 With SAPI, it couldn't be easier!
 
 ## What are we building today?
